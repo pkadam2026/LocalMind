@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LocalMind.API/LocalMind.API.csproj" />
+  <Project Path="LocalMind.CoreAI/LocalMind.CoreAI.csproj" />
+</Solution>

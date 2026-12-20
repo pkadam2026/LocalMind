@@ -1,0 +1,6 @@
+@LocalMind.API_HostAddress = http://localhost:5202
+
+GET {{LocalMind.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
